@@ -8,7 +8,7 @@
 <header><div class="brand"><div class="compass">✥</div><div><div class="eyebrow">Carnet d'exploration · 01</div><h1>Les aventures de Félix</h1></div></div><div class="tools"><button id="sound" class="small" aria-pressed="false">♪ Son</button><button id="restart" class="small">↻ Recommencer</button></div></header>
 <main><section class="panel" id="panel" aria-label="Mission"></section></main>
 <script>
-const files={idle:'minimax-h3-max_b_Оживи_прикреплённое_.mp4',welcome:'flux-3-video_b_Оживи_прикреплённое_.mp4',success:'success.mp4',retry:'retry.mp4',victory:'victory.mp4'};
+const files={idle:'flux-3-video_b_Оживи_прикреплённое_.mp4',welcome:'minimax-h3-max_b_Оживи_прикреплённое_.mp4',success:'success.mp4',retry:'retry.mp4',victory:'victory.mp4'};
 const videos={}; for(const [key,file] of Object.entries(files)){videos[key]=document.getElementById(key);videos[key].src=encodeURI(file)}
 const questions=[
 ['Quelle est la capitale de la France ?',['Lyon','Paris','Marseille'],1],
